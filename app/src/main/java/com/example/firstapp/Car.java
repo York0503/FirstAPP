@@ -79,6 +79,10 @@ public class Car {
 
         // ===== Step 3: 只更新 X 位置（左右移動） =====
         x += velocityX;
+
+        float velocityY = speed * (float) Math.cos(radians);
+
+        y -= velocityY;
         // Y 軸不動 — 前進感由 Road 虛線滾動提供
     }
 
@@ -109,12 +113,12 @@ public class Car {
 
     /** 按下左按鈕 → 設定目標轉向角為負值（左轉） */
     public void moveLeft() {
-        steeringAngle = -GameConfig.CAR_MAX_STEER_ANGLE;
+        steeringAngle += -GameConfig.CAR_MAX_STEER_ANGLE;
     }
 
     /** 按下右按鈕 → 設定目標轉向角為正值（右轉） */
     public void moveRight() {
-        steeringAngle = GameConfig.CAR_MAX_STEER_ANGLE;
+        steeringAngle += GameConfig.CAR_MAX_STEER_ANGLE;
     }
 
     /** 放開按鈕 → 方向盤回正（目標角度歸零） */
