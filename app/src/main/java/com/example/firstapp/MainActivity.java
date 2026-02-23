@@ -1,5 +1,6 @@
 package com.example.firstapp;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 
@@ -48,6 +49,13 @@ public class MainActivity extends AppCompatActivity {
         // 設置按鈕點擊事件：按鈕 → GameView → Car → 設定轉向角度
         btnLeft.setOnClickListener(v -> gameView.moveLeft());
         btnRight.setOnClickListener(v -> gameView.moveRight());
+
+        // GA 模擬按鈕
+        Button btnSimulation = findViewById(R.id.btnSimulation);
+        btnSimulation.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, SimulationActivity.class);
+            startActivity(intent);
+        });
     }
 
     /**

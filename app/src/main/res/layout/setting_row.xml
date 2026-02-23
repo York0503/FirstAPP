@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="4dp">
+
+    <TextView
+        android:id="@+id/tvParamName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="參數名稱"
+        android:textSize="13sp"
+        android:textColor="#FFE0E0E0" />
+
+    <EditText
+        android:id="@+id/etParamValue"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:inputType="numberDecimal|numberSigned"
+        android:textSize="13sp"
+        android:textColor="#FFFFFFFF"
+        android:backgroundTint="#FF444466"
+        android:paddingHorizontal="8dp"
+        android:gravity="center"
+        android:singleLine="true" />
+
+</LinearLayout>

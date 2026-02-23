@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FF1A1A2E">
+
+    <!-- 頂部標題列 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp"
+        android:background="#FF16213E">
+
+        <Button
+            android:id="@+id/btnSettingsBack"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="◀ 返回"
+            android:textSize="14sp"
+            android:backgroundTint="#FF757575" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="超參數設定"
+            android:textSize="20sp"
+            android:textColor="#FFFFFFFF"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <Button
+            android:id="@+id/btnResetDefaults"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="重置預設"
+            android:textSize="14sp"
+            android:backgroundTint="#FFFF5722" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ===== GA 核心 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GA 核心參數"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowPopulationSize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowChromosomeLength"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMaxSteps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowTournamentSize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowEliteCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowCrossoverRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMutationRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMaxGenerations"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowRenderTopN"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 多樣性保護 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="多樣性保護"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowImmigrantRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMaxMutationMultiplier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 手臂關節 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="手臂關節"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowLinkLengths"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowJointMinAngles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowJointMaxAngles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMaxDeltaAngles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 地圖 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="地圖設定"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMapWidth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMapHeight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowObstacleCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowTargetCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowObstacleRadius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowTargetRadius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowBaseSafeDistance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowObjectMinDistance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 區域偵測 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="區域偵測半徑"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowRedZoneRadius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowYellowZoneRadius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowGreenZoneRadius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 適應度權重 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="適應度權重"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWSurvival"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWTaskProgress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWGreenZone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWRedZonePenalty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWTaskComplete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWReturnHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWEfficiency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWDistShaping"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowWMinDistBonus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 任務 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="任務參數"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowMoveToThreshold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowReturnHomeTolerance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowDefaultTaskCommands"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- ===== 持久化/背景 ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="持久化 / 背景"
+                android:textSize="16sp"
+                android:textColor="#FF64B5F6"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowAutoSaveInterval"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <include layout="@layout/setting_row"
+                android:id="@+id/rowSnapshotUpdateInterval"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- 底部留白 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 底部儲存按鈕 -->
+    <Button
+        android:id="@+id/btnSettingsSave"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="12dp"
+        android:text="儲存設定"
+        android:textSize="18sp"
+        android:backgroundTint="#FF4CAF50" />
+
+</LinearLayout>
